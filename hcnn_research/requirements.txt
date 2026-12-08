@@ -1,6 +1,7 @@
 numpy
-torch
-matplotlib
-scipy
 pandas
-notebook
+scipy
+scikit-learn
+matplotlib
+torch
+jupyter

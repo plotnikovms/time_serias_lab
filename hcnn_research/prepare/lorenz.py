@@ -13,7 +13,7 @@ def lorenz_rhs(t, state, sigma, rho, beta):
     return dx, dy, dz
 
 
-def generate_lorenz(
+def prepare_lorenz(
     sigma=10.0,
     rho=28.0,
     beta=8.0 / 3.0,
@@ -22,7 +22,7 @@ def generate_lorenz(
     dt=0.01,
     stride=8,
 ) -> np.ndarray:
-    """Generate a Lorenz time series of shape (steps, 3)."""
+    """Generate a Lorenz time series."""
     t = np.arange(raw_points) * dt
 
     solution = solve_ivp(

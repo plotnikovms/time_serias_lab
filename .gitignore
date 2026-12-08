@@ -23,3 +23,9 @@ venv/
 
 # Environment variables
 .env
+
+
+AGENTS.md
+
+hcnn_research/results/runs/
+
